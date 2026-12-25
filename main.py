@@ -15,17 +15,19 @@ Candidates drafted and weighed on dry wit, realism, and sharpness:
   7. Good, the shakeout started right after my fill, which proves the
      whales noticed my size.
 
-Winner: candidate 6's exit-liquidity/resistance reversal, grounded with
-the concrete five-minute drawdown and the breakeven-exit prayer every
-top-buyer actually makes. One sentence, dry, and said to oneself.
+Winner, revised after running the first version: candidate 6's
+exit-liquidity/resistance reversal, tightened. The first line explained
+the breakeven prayer and weakened the punch; the revision states the
+exact-top buy instantly and ends on the drier threat — price can respect
+the new resistance or find out. One sentence, 126 characters, dry, and
+said to oneself five minutes after the fill.
 """
 
 import os
 
 LINE = (
-    "Down 12% in five minutes: I'm not exit liquidity, I'm the new "
-    "resistance level, and I just need price to respect it enough to "
-    "let me out at breakeven."
+    "Bought the exact top five minutes ago: I'm not exit liquidity, "
+    "I'm the new resistance, and price can respect that or find out."
 )
 
 
