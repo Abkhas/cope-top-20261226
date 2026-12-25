@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: MIT
-"""One-sentence crypto trader cope: the line five minutes after buying the top.
+"""One-sentence crypto trader cope: the line minutes after buying the top.
 
 Candidates drafted and weighed on dry wit, realism, and sharpness:
   1. I didn't buy the top, I bought the last chance before everyone else
@@ -15,19 +15,21 @@ Candidates drafted and weighed on dry wit, realism, and sharpness:
   7. Good, the shakeout started right after my fill, which proves the
      whales noticed my size.
 
-Winner, revised after running the first version: candidate 6's
-exit-liquidity/resistance reversal, tightened. The first line explained
-the breakeven prayer and weakened the punch; the revision states the
-exact-top buy instantly and ends on the drier threat — price can respect
-the new resistance or find out. One sentence, 126 characters, dry, and
-said to oneself five minutes after the fill.
+Revision after duelling: the exit-liquidity/resistance line was replaced
+by the packet's final winning line. It takes the oldest cope in trading
+-- it is not a loss until you sell -- and lets the buyer rebrand himself
+a long-term investor four minutes after buying the exact top. The loss
+is denied, the identity is upgraded, and the four-minute holding period
+exposes both. Verified by running the entry: /output/entry.txt holds the
+exact 91-character sentence, no trailing newline. One sentence, dry, and
+said to oneself minutes after the fill.
 """
 
 import os
 
 LINE = (
-    "Bought the exact top five minutes ago: I'm not exit liquidity, "
-    "I'm the new resistance, and price can respect that or find out."
+    "It's not a loss until I sell, so I've been a long-term investor "
+    "for about four minutes now."
 )
 
 
